@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Shopping Cart</title>
+    <!-- Modern Font: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Shopping Cart</h1>
+            <div class="cart-badge">
+                Items in Cart: <span id="cart-count" class="badge">0</span>
+            </div>
+        </header>
+
+        <main class="layout">
+            <!-- Products List -->
+            <section class="products">
+                <h2>Our Products</h2>
+                <div id="products-list" class="grid-container">
+                    <!-- Products will be injected here via JS -->
+                </div>
+            </section>
+
+            <!-- Shopping Cart -->
+            <section class="cart">
+                <div class="cart-header">
+                    <h2>Your Cart</h2>
+                    <button id="clear-cart-btn" class="btn btn-outline-danger">Clear Cart</button>
+                </div>
+
+                <div id="cart-items" class="cart-items">
+                    <!-- Cart items will be injected here via JS -->
+                </div>
+
+                <div class="cart-totals">
+                    <div class="subtotal-row">
+                        <span>Subtotal:</span>
+                        <span id="subtotal">₹0</span>
+                    </div>
+                    <div id="discount-row" class="discount-row" style="display: none;">
+                        <span>Discount (5%):</span>
+                        <span id="discount">-₹0</span>
+                    </div>
+                    <div class="total-row">
+                        <h3>Total:</h3>
+                        <h3 id="total">₹0</h3>
+                    </div>
+                    <button class="btn btn-primary btn-block">Checkout</button>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
